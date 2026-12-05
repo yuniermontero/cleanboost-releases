@@ -4,6 +4,14 @@ Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. Cl
 
 <!-- versiones -->
 
+## 0.23.1 · 5 de diciembre de 2026
+- Un solo aviso al abrir un juego aunque tenga varios procesos.
+- El juego ya no aparece en Cerrar antes de jugar.
+- La variación del ping se muestra con decimales.
+
+[Descargar 0.23.1](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.23.1)
+
+
 ## 0.23.0 · 5 de diciembre de 2026
 - La Ruta de juego se mide sola en cada partida, sin pulsar nada: ping, variación, pérdida y el camino hasta el servidor.
 - Arreglado: no encontraba el servidor del juego.
