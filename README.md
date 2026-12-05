@@ -1,2 +1,213 @@
-# cleanboost-releases
-Versiones publicadas de CleanBoost (instalador y latest.json firmado)
+# CleanBoost: novedades por versión
+
+Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. CleanBoost avisa en la campanita cuando hay una nueva; también puedes descargarla en [Versiones](https://github.com/yuniermontero/cleanboost-releases/releases). Cada instalador va firmado y CleanBoost comprueba la firma antes de instalarlo.
+
+<!-- versiones -->
+
+## 0.22.0 · 5 de diciembre de 2026
+- Nueva pestaña **Ruta de juego** en Boost (modos Juego y Streamer).
+- Detecta el servidor al que se conecta tu juego, sin tocar el juego ni su anti-cheat.
+- Mide ping, variación (jitter) y paquetes perdidos, con gráfica.
+- Muestra el camino salto a salto y en qué tramo se pierde el tiempo: tu casa, tu compañía de internet o el servidor.
+- Guarda los análisis para comparar a distintas horas.
+- Delta Force reconocido como juego.
+
+[Descargar 0.22.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.22.0)
+
+## 0.21.1 · 5 de diciembre de 2026
+- Gasta menos: con la ventana minimizada se paran el refresco, las animaciones y las listas en vivo.
+- Al minimizar, la memoria vuelve a Windows.
+- Las animaciones del botón del Boost solo se mueven cuando ves su página.
+
+[Descargar 0.21.1](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.21.1)
+
+## 0.21.0 · 3 de diciembre de 2026
+- El Boost da prioridad solo al programa que estás usando; el juego nunca se toca.
+- Nuevo modo **Streamer**: OBS y compañía siempre con prioridad.
+- El aviso de pendrive expulsado se cierra solo a los 5 segundos.
+- Batería de los auriculares Bluetooth junto a la salida de sonido.
+
+[Descargar 0.21.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.21.0)
+
+## 0.20.0 · 2 de diciembre de 2026
+- Menú más corto, con pestañas dentro de cada sección.
+- Programar limpieza, dentro de Limpieza.
+- El Boost detecta tus programas de diseño, cine y programación y los muestra con su icono.
+- Boost personalizado en Ajustes.
+- Historial de juego dentro del modo Juego.
+- Mi equipo: pantalla (brillo, contraste y color), periféricos y batería.
+- Fechas siempre en español.
+
+[Descargar 0.20.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.20.0)
+
+## 0.19.0 · 2 de diciembre de 2026
+- Boost con modos: Juego, Diseño, Cine y Programación.
+- Copias de seguridad a pendrive, disco, Google Drive u OneDrive.
+- Aviso de calor de la tarjeta gráfica fuera de partida.
+- Ping al router y a Internet en el overlay.
+- Batería de ratones y auriculares Bluetooth.
+- Instalador .exe con icono.
+
+[Descargar 0.19.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.19.0)
+
+## 0.18.0 · 2 de diciembre de 2026
+- Mantenimiento automático programable (cada día, semana o mes, a tu hora), con análisis de Defender e informe en el Asistente.
+- Sonido propio en los avisos y opción de silenciarlos.
+- El Asistente guarda todos los avisos con día y hora.
+- Arreglado el botón de Steam.
+
+[Descargar 0.18.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.18.0)
+
+## 0.17.2 · 30 de noviembre de 2026
+- La lista de pendrives sale encima de los iconos ocultos de la barra y tiene una X para cerrarla.
+- Mientras Defender analiza, dice cuántos minutos lleva y puedes cancelarlo.
+
+[Descargar 0.17.2](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.17.2)
+
+## 0.17.1 · 30 de noviembre de 2026
+- Un solo aviso por pendrive aunque tenga dos particiones.
+- Icono de la bandeja: clic, pendrives; doble clic, abre CleanBoost; clic derecho, menú.
+- Corregido el falso aviso de amenazas al analizar un pendrive con Defender.
+
+[Descargar 0.17.1](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.17.1)
+
+## 0.17.0 · 30 de noviembre de 2026
+- Fabricante de cada aparato de tu red.
+- Salida de sonido en el menú de la bandeja.
+- Steam en el aviso del Game Boost.
+- Curva de FPS y temperatura por minuto en cada partida.
+- Pendrives recordados con su análisis.
+
+[Descargar 0.17.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.17.0)
+
+## 0.16.1 · 30 de noviembre de 2026
+- Actualizaciones sin llave: el repositorio de versiones es público y cada versión sigue firmada.
+
+[Descargar 0.16.1](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.16.1)
+
+## 0.16.0 · 30 de noviembre de 2026
+- Pendrives en la bandeja: capacidad, si está analizado y botones Analizar y Expulsar.
+
+[Descargar 0.16.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.16.0)
+
+## 0.15.1 · 30 de noviembre de 2026
+- Arreglado: la 0.15.0 se cerraba al abrir la ventana.
+- Un fallo de la interfaz ya no cierra CleanBoost.
+
+[Descargar 0.15.1](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.15.1)
+
+## 0.15.0 · 30 de noviembre de 2026
+- Mi equipo: inventario completo con mejoras gratis.
+- Pendrives: aviso, revisión, análisis con Defender y expulsión segura.
+- Game Boost animado y botón de modo claro u oscuro.
+- Escudo con pasos para subir la nota.
+- Iconos en Programas y un asistente que arregla cosas solo.
+
+[Descargar 0.15.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.15.0)
+
+## 0.14.0 · 30 de noviembre de 2026
+- Historial de partidas con gráficos: mapa de uso, salud por colores y tarjetas por partida.
+- Botones con icono de Discord y Steam.
+- Salidas de sonido con icono.
+- Modo oscuro y menú ordenable arrastrando.
+- La campanita avisa sola.
+
+[Descargar 0.14.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.14.0)
+
+## 0.13.0 · 29 de noviembre de 2026
+- Partidas con y sin Game Boost en gráfico.
+- Informe semanal con gráficos en el Panel.
+- Prioridad baja para lo que gasta CPU de fondo al jugar.
+- Perfil por juego y aviso de calor.
+- Pistas de apagados y tiempos de arranque en gráfico.
+
+[Descargar 0.13.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.13.0)
+
+## 0.12.0 · 29 de noviembre de 2026
+- Game Boost: botón Abrir Discord y cambio de salida de sonido.
+- Al activar el Game Boost pregunta si abrir Discord y dice por dónde sale el sonido.
+
+[Descargar 0.12.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.12.0)
+
+## 0.11.0 · 26 de noviembre de 2026
+- Pestaña Drivers en Programas (Windows Update y NVIDIA).
+- Barra de FPS con tamaño, colores, transparencia y esquina, con vista previa.
+- Botón Abrir router en Mi red.
+
+[Descargar 0.11.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.11.0)
+
+## 0.10.0 · 26 de noviembre de 2026
+- 1 % low en el overlay.
+- Extensiones del navegador con sus permisos.
+- Historial de temperatura y espacio de los discos.
+- Mantenimiento semanal opcional.
+
+[Descargar 0.10.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.10.0)
+
+## 0.9.0 · 26 de noviembre de 2026
+- Apps y red: procesos de cada app y datos de red en tiempo real.
+- Medir velocidad de bajada y subida.
+- Comprobar errores de disco con barra de progreso.
+
+[Descargar 0.9.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.9.0)
+
+## 0.8.1 · 26 de noviembre de 2026
+- Progreso real al analizar y desfragmentar, con botón Detener.
+- Descripción de cada app que cierra el Game Boost.
+
+[Descargar 0.8.1](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.8.1)
+
+## 0.8.0 · 25 de noviembre de 2026
+- Escudo con nota de protección.
+- Prueba de conexión y tus equipos en Mi red.
+- Pestañas en Programas, progreso al limpiar y consejos de discos.
+
+[Descargar 0.8.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.8.0)
+
+## 0.7.0 · 25 de noviembre de 2026
+- Errores graves de Windows explicados.
+- Firma digital de lo que arranca con Windows.
+- Programas desactualizados y gráfico de los que más ocupan.
+- Modo eficiencia para apps de fondo al jugar y RAM en el overlay.
+- Punto de restauración antes de cambios.
+- Botón de emergencia para cortar Internet.
+
+[Descargar 0.7.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.7.0)
+
+## 0.6.1 · 25 de noviembre de 2026
+- Los puertos que bloqueas ya no vuelven a salir como aviso.
+- Tras actualizar, CleanBoost se vuelve a abrir solo.
+
+[Descargar 0.6.1](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.6.1)
+
+## 0.6.0 · 25 de noviembre de 2026
+- Los avisos de red explican qué es cada programa, quién lo firmó y a dónde se conecta.
+- Botones directos en Lo más importante (Bloquear, Abrir ajuste, Ver discos).
+- Al desinstalar un programa, CleanBoost busca los restos y te deja elegir qué quitar.
+
+[Descargar 0.6.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.6.0)
+
+## 0.5.0 · 25 de noviembre de 2026
+- Aviso si la MAC de tu router cambia o un equipo se hace pasar por él.
+- Al abrir Steam o un juego, CleanBoost pregunta si activar el Game Boost (nunca se activa solo).
+
+[Descargar 0.5.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.5.0)
+
+## 0.4.0 · 25 de noviembre de 2026
+- Vive en la bandeja como protector, con avisos de consumo alto, apps nuevas en la red y equipos nuevos en el wifi.
+- Game Boost desde la bandeja, con overlay de FPS y temperaturas.
+- Procesos por CPU, RAM y tarjeta gráfica.
+- Escudo con acciones y bloqueo de puertos.
+- Análisis del contenido de los discos.
+
+[Descargar 0.4.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.4.0)
+
+## 0.3.0 · 19 de noviembre de 2026
+- Icono y campanita de actualizaciones.
+- Uso de CPU, RAM y tarjeta gráfica en vivo.
+- Todos los discos con su riesgo y optimización.
+- Asistente con lo que conviene hacer.
+- Limpieza con vista previa y archivos duplicados.
+- Interruptores de inicio, botón Desinstalar y Game Boost.
+
+[Descargar 0.3.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.3.0)
