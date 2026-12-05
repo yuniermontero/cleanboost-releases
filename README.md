@@ -4,6 +4,15 @@ Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. Cl
 
 <!-- versiones -->
 
+## 0.24.1 · 5 de diciembre de 2026
+- Túnel más seguro.
+- Para guardar, cambiar o quitar el servidor del túnel ahora Windows pide confirmación de administrador, así ningún programa malicioso puede cambiarlo por otro.
+- Encender y apagar sigue siendo un clic.
+- Si el servicio de CleanBoost se cae, Windows lo vuelve a arrancar y apaga cualquier túnel que hubiera quedado encendido.
+
+[Descargar 0.24.1](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.24.1)
+
+
 ## 0.24.0 · 5 de diciembre de 2026
 - Nuevo: Túnel (VPN) propio en Boost, Al jugar.
 - Te deja jugar como si estuvieras en Estados Unidos con un servidor vuestro y gratis, para emparejar con tus amigos en Norteamérica.
