@@ -4,6 +4,14 @@ Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. Cl
 
 <!-- versiones -->
 
+## 0.23.0 · 5 de diciembre de 2026
+- La Ruta de juego se mide sola en cada partida, sin pulsar nada: ping, variación, pérdida y el camino hasta el servidor.
+- Arreglado: no encontraba el servidor del juego.
+- El ping de cada partida sale en el historial.
+
+[Descargar 0.23.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.23.0)
+
+
 ## 0.22.0 · 5 de diciembre de 2026
 - Nueva pestaña **Ruta de juego** en Boost (modos Juego y Streamer).
 - Detecta el servidor al que se conecta tu juego, sin tocar el juego ni su anti-cheat.
