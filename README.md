@@ -4,6 +4,15 @@ Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. Cl
 
 <!-- versiones -->
 
+## 0.24.2 · 5 de diciembre de 2026
+- Versión estable sin el túnel (VPN).
+- Se quitó el mosaico del túnel y todo lo relacionado; si tu PC guardó algo del túnel, CleanBoost lo borra solo al actualizar.
+- La Ruta de juego y el registro de tus partidas siguen igual.
+- Además, si el servicio de CleanBoost se cae, Windows lo vuelve a arrancar solo.
+
+[Descargar 0.24.2](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.24.2)
+
+
 ## 0.24.1 · 5 de diciembre de 2026
 - Túnel más seguro.
 - Para guardar, cambiar o quitar el servidor del túnel ahora Windows pide confirmación de administrador, así ningún programa malicioso puede cambiarlo por otro.
