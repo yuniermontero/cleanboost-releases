@@ -4,6 +4,17 @@ Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. Cl
 
 <!-- versiones -->
 
+## 0.24.0 · 5 de diciembre de 2026
+- Nuevo: Túnel (VPN) propio en Boost, Al jugar.
+- Te deja jugar como si estuvieras en Estados Unidos con un servidor vuestro y gratis, para emparejar con tus amigos en Norteamérica.
+- Funciona con cualquier juego y solo se enciende y se apaga a mano.
+- Necesita WireGuard (gratis) y el archivo .conf que te pase quien administra el servidor.
+- Si el servidor deja de responder se apaga solo y vuelves a tu conexión normal.
+- La Ruta de juego marca las partidas jugadas con túnel para comparar el ping.
+
+[Descargar 0.24.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.24.0)
+
+
 ## 0.23.1 · 5 de diciembre de 2026
 - Un solo aviso al abrir un juego aunque tenga varios procesos.
 - El juego ya no aparece en Cerrar antes de jugar.
