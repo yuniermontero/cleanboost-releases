@@ -4,6 +4,14 @@ Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. Cl
 
 <!-- versiones -->
 
+## 0.26.1 · 6 de diciembre de 2026
+- Arreglado: guardar un límite de FPS cerraba el servicio y salía 'el servicio no responde'.
+- Ya se guarda y está probado en una RTX 3060.
+- Límite de energía recomendado al 90 %, que ponen las tres curvas de ventiladores.
+
+[Descargar 0.26.1](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.26.1)
+
+
 ## 0.26.0 · 6 de diciembre de 2026
 - Límite de FPS para todos tus juegos o para cada uno (Mi equipo > Gráfica), guardado en el driver de NVIDIA como su Panel de control: no toca el juego ni el anti-cheat.
 - Encuentra solo los juegos de Steam, Epic y Xbox.
