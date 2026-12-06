@@ -4,6 +4,14 @@ Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. Cl
 
 <!-- versiones -->
 
+## 0.26.0 · 6 de diciembre de 2026
+- Límite de FPS para todos tus juegos o para cada uno (Mi equipo > Gráfica), guardado en el driver de NVIDIA como su Panel de control: no toca el juego ni el anti-cheat.
+- Encuentra solo los juegos de Steam, Epic y Xbox.
+- La curva de ventiladores se vuelve a poner sola si otro programa, como la app de NVIDIA, la cambia.
+
+[Descargar 0.26.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.26.0)
+
+
 ## 0.25.0 · 6 de diciembre de 2026
 - Nuevo: control de los ventiladores de la gráfica, sin MSI Afterburner.
 - En Mi equipo > Gráfica eliges una curva (Silenciosa, Recomendada, Máxima frescura o la tuya) y, si quieres, bajas el límite de energía para que vaya más fresca.
