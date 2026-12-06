@@ -4,6 +4,17 @@ Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. Cl
 
 <!-- versiones -->
 
+## 0.25.0 · 6 de diciembre de 2026
+- Nuevo: control de los ventiladores de la gráfica, sin MSI Afterburner.
+- En Mi equipo > Gráfica eliges una curva (Silenciosa, Recomendada, Máxima frescura o la tuya) y, si quieres, bajas el límite de energía para que vaya más fresca.
+- A 80 grados los ventiladores siempre van al 100 %.
+- Si lo apagas, cierras CleanBoost o algo falla, la tarjeta vuelve sola a su modo automático.
+- Solo tarjetas NVIDIA.
+- Cierra MSI Afterburner y quítalo del inicio para que mande CleanBoost.
+
+[Descargar 0.25.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.25.0)
+
+
 ## 0.24.3 · 6 de diciembre de 2026
 - Arreglado el resumen semanal: el aviso Tu semana ahora abre Boost > Historial de partidas con tus gráficos, y el Panel también muestra las horas jugadas por día.
 - Los apagados inesperados ya cuentan en Errores graves por día.
