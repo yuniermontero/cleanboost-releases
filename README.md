@@ -4,6 +4,14 @@ Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. Cl
 
 <!-- versiones -->
 
+## 0.24.3 · 6 de diciembre de 2026
+- Arreglado el resumen semanal: el aviso Tu semana ahora abre Boost > Historial de partidas con tus gráficos, y el Panel también muestra las horas jugadas por día.
+- Los apagados inesperados ya cuentan en Errores graves por día.
+- La salud del PC ya no avisa de bajadas falsas cuando solo cambia lo que tienes abierto.
+
+[Descargar 0.24.3](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.24.3)
+
+
 ## 0.24.2 · 5 de diciembre de 2026
 - Versión estable sin el túnel (VPN).
 - Se quitó el mosaico del túnel y todo lo relacionado; si tu PC guardó algo del túnel, CleanBoost lo borra solo al actualizar.
