@@ -4,6 +4,14 @@ Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. Cl
 
 <!-- versiones -->
 
+## 0.26.7 · 6 de diciembre de 2026
+- Overlay: nuevo dato 'Servidor de la partida' (ciudad y ping), apagado por defecto; se enciende en Ajustes > Barra de FPS.
+- 'Medir cada partida sola' vuelve a venir encendido.
+- Ajustes tiene pestanas: General e Historial de versiones.
+
+[Descargar 0.26.7](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.26.7)
+
+
 ## 0.26.6 · 6 de diciembre de 2026
 - Arreglado: si salia otra version antes de instalar la anterior, la campanita se quedaba con la vieja.
 - Ahora busca cada 10 minutos, al traer la ventana al frente y al abrir la campanita.
