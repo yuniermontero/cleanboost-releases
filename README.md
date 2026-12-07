@@ -4,6 +4,13 @@ Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. Cl
 
 <!-- versiones -->
 
+## 0.26.3 · 6 de diciembre de 2026
+- El Game Boost pausa el indexado de búsqueda de Windows mientras juegas, para que el disco no trabaje a mitad de partida, y lo reanuda al apagarlo.
+- Si algo fallara, vuelve solo.
+
+[Descargar 0.26.3](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.26.3)
+
+
 ## 0.26.2 · 6 de diciembre de 2026
 - CleanBoost reconoce Battlefield, Apex, EA SPORTS FC, Call of Duty, Overwatch y otros juegos que se abren desde sus propias apps: ofrece el Game Boost y el overlay mide sus FPS.
 - La ruta al servidor avisa cuando el juego te manda a un servidor lejano y te dice el ping que tenías en el cercano.
