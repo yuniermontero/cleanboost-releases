@@ -4,6 +4,14 @@ Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. Cl
 
 <!-- versiones -->
 
+## 0.26.6 · 6 de diciembre de 2026
+- Arreglado: si salia otra version antes de instalar la anterior, la campanita se quedaba con la vieja.
+- Ahora busca cada 10 minutos, al traer la ventana al frente y al abrir la campanita.
+- Nuevo: Ajustes > Historial de versiones, con lo que trajo cada actualizacion.
+
+[Descargar 0.26.6](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.26.6)
+
+
 ## 0.26.5 · 6 de diciembre de 2026
 - Arreglado: Ajustes > Boost personalizado se abria siempre en Diseno y lo que anadias sin cambiar de pestana se guardaba ahi.
 - Ahora se abre en el modo de tu Boost y el boton dice a cual se anade.
