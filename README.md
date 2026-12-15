@@ -4,6 +4,13 @@ Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. Cl
 
 <!-- versiones -->
 
+## 0.27.0 · 15 de diciembre de 2026
+- Pagina nueva Atajos: abre Steam, tus juegos, Photoshop o cualquier programa con una combinacion de teclas, sin chocar con los atajos de Word, Photoshop y otros.
+- Incluye la lista de atajos de Windows con buscador.
+
+[Descargar 0.27.0](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.27.0)
+
+
 ## 0.26.7 · 6 de diciembre de 2026
 - Overlay: nuevo dato 'Servidor de la partida' (ciudad y ping), apagado por defecto; se enciende en Ajustes > Barra de FPS.
 - 'Medir cada partida sola' vuelve a venir encendido.
