@@ -4,6 +4,13 @@ Aquí está lo nuevo de cada versión, de la más reciente a la más antigua. Cl
 
 <!-- versiones -->
 
+## 0.27.2 · 17 de diciembre de 2026
+- La pregunta de abrir Discord o Steam sale tambien en modo Streamer.
+- Sin tarjeta NVIDIA compatible la curva de ventiladores queda apagada y no se puede encender.
+
+[Descargar 0.27.2](https://github.com/yuniermontero/cleanboost-releases/releases/tag/v0.27.2)
+
+
 ## 0.27.1 · 17 de diciembre de 2026
 - Arreglado: la pregunta de abrir Discord o Steam ya solo sale al encender el Boost en modo Juego, no en Diseno, Cine, Programacion ni Streamer.
 
